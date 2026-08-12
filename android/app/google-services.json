@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "524618359135",
+    "firebase_url": "https://microfinanceapp-a2f68-default-rtdb.firebaseio.com",
+    "project_id": "microfinanceapp-a2f68",
+    "storage_bucket": "microfinanceapp-a2f68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:524618359135:android:791c8b80f0732f1cf416ea",
+        "android_client_info": {
+          "package_name": "com.example.kulu_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbSOiKIPzLx8rv2Pmka1m2xSFPYge6ha8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
